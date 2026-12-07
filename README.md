@@ -68,7 +68,7 @@ cal.html
         </title>
     </head>
     <body>
-        <h1>Adhavan (26012140)</h1>
+        <h1>Sanjana Singh (26008903)</h1>
         <form method="POST">
             {%csrf_token%}
             <label>Initial Customer</label>
