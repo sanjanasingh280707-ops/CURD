@@ -18,7 +18,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
 ## PROGRAM
-.....
+````
 urls.py
 from django.contrib import admin
 from django.urls import path
@@ -81,7 +81,7 @@ cal.html
         </form>
     </body>
 </html>
-....
+````
 
 
 ## OUTPUT
